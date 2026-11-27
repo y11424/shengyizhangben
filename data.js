@@ -19,7 +19,7 @@
 
 window.SITE_DATA = {
   site: {
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-11-27',
     notice: '', // 需要置顶公告时填一句话，留空则不显示
   },
 
@@ -36,9 +36,9 @@ window.SITE_DATA = {
       badge: '主推 · 回收站 / 中转站',
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
-      version: '4.3 Pro',
-      versionCode: 21,
-      released: '2026-11-23',
+      version: '4.4 Pro',
+      versionCode: 22,
+      released: '2026-11-27',
       features: [
         '散户单与企业对接单双轨开单',
         '支出单、收入单开单，数量栏可直接输算式',
@@ -63,7 +63,7 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/pro.apk',
-          fileName: '生意账本-回收专业版_4.3-Pro.apk',
+          fileName: '生意账本-回收专业版_4.4-Pro.apk',
           size: '3.28 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
@@ -82,14 +82,15 @@ window.SITE_DATA = {
       badge: '经典 · 多行业',
       tagline: '回收 / 收购、零售店、又收又卖的混合经营都能用，安装后自己选经营类型。',
       audience: '零售店、混合经营的小商户、多行业开单记账',
-      version: '3.9',
-      versionCode: 16,
-      released: '2026-11-26',
+      version: '4.1',
+      versionCode: 18,
+      released: '2026-11-27',
       features: [
         '首次打开可选回收 / 零售店 / 通用三种经营类型',
         '支出单、收入单开单，数量栏可直接输算式',
         '库存自动增减，低库存预警',
         '本金、收入支出、按日期 / 按物品统计',
+        '同一 WiFi 下店员用手机或电脑浏览器开单：主机端扫码接入、按设备授权，数据仍只存主机',
         '价格历史能读出每次调价：点上标价格，图表下方列出时间 / 价格 / 价差',
         '单据 PDF 为黑白紧凑表格，一页放 15 条以上明细，打印复印更清晰',
         '历史订单支持按日期与筛选批量导出 PDF，一单一个文件',
@@ -104,8 +105,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/general.apk',
-          fileName: '生意账本-通用版_3.9.apk',
-          size: '3.50 MB',
+          fileName: '生意账本-通用版_4.1.apk',
+          size: '3.78 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pThKjpE_J8bXnTRxfw0AoA1?pwd=tmfy',
         code: 'tmfy',
@@ -118,6 +119,35 @@ window.SITE_DATA = {
   },
 
   changelog: [
+    {
+      product: '通用版',
+      version: '4.1',
+      date: '2026-11-27',
+      items: [
+        '新增「同局域网共享」：数据管理里开启后，同一 WiFi 下的手机或电脑用浏览器就能开单、看历史、看统计，不用装 App；关闭即停，数据始终只在主机这台安卓设备上',
+        '扫码直接进入：主机页面上有一张二维码，用另一台手机扫一下即完成配对；没扫码的输入 6 位配对码申请，主机点「允许」后才可用',
+        '按设备授权：开单 / 看统计 / 看历史 / 看结余与净额 四项单独勾选，新设备默认只读；最多 3 台同时在线，随时可改名或移除',
+        '网页端与手机端同一套业务规则：金额、去皮算式、库存预警、单号都由主机统一计算，两边单据完全一致',
+        '授权到期时网页端同样只读：能查不能写，激活后自动恢复，设备不用重新配对',
+        '内部同步：订单写入改为整单事务（明细中途失败不再留半张单），单号在写单时统一分配，为网页端多人同时开单做准备；界面与操作没有变化',
+      ],
+    },
+    {
+      product: '回收专业版',
+      version: '4.4 Pro',
+      date: '2026-11-27',
+      items: [
+        '修复已知问题',
+      ],
+    },
+    {
+      product: '通用版',
+      version: '4.0',
+      date: '2026-11-27',
+      items: [
+        '修复已知问题',
+      ],
+    },
     {
       product: '通用版',
       version: '3.9',
