@@ -19,7 +19,7 @@
 
 window.SITE_DATA = {
   site: {
-    updatedAt: '2026-11-30',
+    updatedAt: '2026-12-08',
     notice: '', // 需要置顶公告时填一句话，留空则不显示
   },
 
@@ -36,11 +36,11 @@ window.SITE_DATA = {
       badge: '主推 · 回收站 / 中转站',
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
-      version: '4.4 Pro',
-      versionCode: 23,
-      released: '2026-11-27',
+      version: '4.5 Pro',
+      versionCode: 24,
+      released: '2026-12-08',
       features: [
-        '散户单与企业对接单双轨开单',
+        '散户单与详细业务单双轨开单',
         '支出单、收入单开单，数量栏可直接输算式',
         '库存自动增减，低库存预警',
         '本金、收入支出、按日期 / 按物品统计',
@@ -50,10 +50,10 @@ window.SITE_DATA = {
         '物品与订单 CSV 导入导出，本地备份',
         '数据只存本机，不联网也能用',
         '来源 / 去向 / 转运方 / 车牌 / 磅单号 / 收据号登记',
-        'A4 收购 / 出售业务单（对账用）',
+        '详细收购 / 出售业务单（对账用）',
         '作业台账与汇总表，CSV / PDF / XLSX 导出',
         '企业档案抬头，单据与台账自动带上公司名称',
-        '本地备份、恢复、同 WiFi 换机迁移',
+        '本地备份、恢复、同 WiFi 换机迁移；换机时发送端出示二维码，另一台手机扫一下自动填好地址和配对码',
         '同局域网协作开单：主机页面出二维码，店员手机扫一下就能进网页开单，也可输配对码由主机逐台审批',
         '收购单去向、出货单来源默认带出企业档案里的公司全称，不用手打',
       ],
@@ -63,8 +63,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/pro.apk',
-          fileName: '生意账本-回收专业版_4.4-Pro.apk',
-          size: '3.29 MB',
+          fileName: '生意账本-回收专业版_4.5-Pro.apk',
+          size: '3.42 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
@@ -82,15 +82,16 @@ window.SITE_DATA = {
       badge: '经典 · 多行业',
       tagline: '回收 / 收购、零售店、又收又卖的混合经营都能用，安装后自己选经营类型。',
       audience: '零售店、混合经营的小商户、多行业开单记账',
-      version: '4.1',
-      versionCode: 19,
-      released: '2026-11-27',
+      version: '4.2',
+      versionCode: 20,
+      released: '2026-12-08',
       features: [
         '首次打开可选回收 / 零售店 / 通用三种经营类型',
         '支出单、收入单开单，数量栏可直接输算式',
         '库存自动增减，低库存预警',
         '本金、收入支出、按日期 / 按物品统计',
         '同一 WiFi 下店员用手机或电脑浏览器开单：主机端扫码接入、按设备授权，数据仍只存主机',
+        '同 WiFi 分享备份也能扫码：发送端出示二维码，另一台手机扫一下自动填好地址和配对码',
         '价格历史能读出每次调价：点上标价格，图表下方列出时间 / 价格 / 价差',
         '单据 PDF 为黑白紧凑表格，一页放 15 条以上明细，打印复印更清晰',
         '历史订单支持按日期与筛选批量导出 PDF，一单一个文件',
@@ -105,8 +106,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/general.apk',
-          fileName: '生意账本-通用版_4.1.apk',
-          size: '3.78 MB',
+          fileName: '生意账本-通用版_4.2.apk',
+          size: '3.91 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pThKjpE_J8bXnTRxfw0AoA1?pwd=tmfy',
         code: 'tmfy',
@@ -119,6 +120,22 @@ window.SITE_DATA = {
   },
 
   changelog: [
+    {
+      product: '回收专业版',
+      version: '4.5 Pro',
+      date: '2026-12-08',
+      items: [
+        '优化使用体验',
+      ],
+    },
+    {
+      product: '通用版',
+      version: '4.2',
+      date: '2026-12-08',
+      items: [
+        '优化使用体验',
+      ],
+    },
     {
       product: '通用版',
       version: '4.1',
