@@ -19,7 +19,7 @@
 
 window.SITE_DATA = {
   site: {
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-10',
     notice: '', // 需要置顶公告时填一句话，留空则不显示
   },
 
@@ -37,7 +37,7 @@ window.SITE_DATA = {
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
       version: '4.5 Pro',
-      versionCode: 24,
+      versionCode: 26,
       released: '2026-12-08',
       features: [
         '散户单与详细业务单双轨开单',
@@ -83,7 +83,7 @@ window.SITE_DATA = {
       tagline: '回收 / 收购、零售店、又收又卖的混合经营都能用，安装后自己选经营类型。',
       audience: '零售店、混合经营的小商户、多行业开单记账',
       version: '4.2',
-      versionCode: 20,
+      versionCode: 21,
       released: '2026-12-08',
       features: [
         '首次打开可选回收 / 零售店 / 通用三种经营类型',
@@ -125,7 +125,7 @@ window.SITE_DATA = {
       version: '4.5 Pro',
       date: '2026-12-08',
       items: [
-        '优化使用体验',
+         '优化使用体验',
       ],
     },
     {

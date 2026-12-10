@@ -110,7 +110,7 @@ table.compare{border-collapse:collapse;width:100%;min-width:560px;font-size:14px
 .receipt-figure figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
 .receipt-text .btn{margin-top:8px}
 
-.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,340px));justify-content:center;gap:18px;margin-top:18px}
 .video-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;text-align:center}
 .video-tag{display:inline-block;font-size:12px;color:var(--green);background:var(--green-soft);
   border-radius:99px;padding:3px 12px;margin-bottom:10px}
