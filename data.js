@@ -19,7 +19,7 @@
 
 window.SITE_DATA = {
   site: {
-    updatedAt: '2026-12-10',
+    updatedAt: '2026-12-15',
     notice: '', // 需要置顶公告时填一句话，留空则不显示
   },
 
@@ -36,9 +36,9 @@ window.SITE_DATA = {
       badge: '主推 · 回收站 / 中转站',
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
-      version: '4.5 Pro',
-      versionCode: 26,
-      released: '2026-12-08',
+      version: '4.6 Pro',
+      versionCode: 27,
+      released: '2026-12-15',
       features: [
         '散户单与详细业务单双轨开单',
         '支出单、收入单开单，数量栏可直接输算式',
@@ -63,8 +63,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/pro.apk',
-          fileName: '生意账本-回收专业版_4.5-Pro.apk',
-          size: '3.42 MB',
+          fileName: '生意账本-回收专业版_4.6-Pro.apk',
+          size: '3.44 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
@@ -82,9 +82,9 @@ window.SITE_DATA = {
       badge: '经典 · 多行业',
       tagline: '回收 / 收购、零售店、又收又卖的混合经营都能用，安装后自己选经营类型。',
       audience: '零售店、混合经营的小商户、多行业开单记账',
-      version: '4.2',
-      versionCode: 21,
-      released: '2026-12-08',
+      version: '4.3',
+      versionCode: 22,
+      released: '2026-12-15',
       features: [
         '首次打开可选回收 / 零售店 / 通用三种经营类型',
         '支出单、收入单开单，数量栏可直接输算式',
@@ -106,8 +106,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/general.apk',
-          fileName: '生意账本-通用版_4.2.apk',
-          size: '3.91 MB',
+          fileName: '生意账本-通用版_4.3.apk',
+          size: '3.93 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pThKjpE_J8bXnTRxfw0AoA1?pwd=tmfy',
         code: 'tmfy',
@@ -121,11 +121,29 @@ window.SITE_DATA = {
 
   changelog: [
     {
+      product: '通用版',
+      version: '4.3',
+      date: '2026-12-15',
+      items: [
+        '修复已知bug',
+      ],
+    },
+    {
+      product: '回收专业版',
+      version: '4.6 Pro',
+      date: '2026-12-15',
+      items: [
+        '修复已知bug',
+      ],
+    },
+    {
       product: '回收专业版',
       version: '4.5 Pro',
       date: '2026-12-08',
       items: [
-         '优化使用体验',
+        '界面优化：列表、卡片、表单的间距与配色统一调整，按钮与输入框对齐更整齐',
+        '「企业对接单」统一改称「详细业务单」，开单页、订单详情、导出菜单与说明书用词一致',
+        '功能与 4.4 一致，原有数据与授权照旧，覆盖安装即可',
       ],
     },
     {

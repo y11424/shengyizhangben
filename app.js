@@ -128,6 +128,25 @@
     sec.insertBefore(tip, sec.querySelector('.download-strip'));
   }
 
+  /* ---------------- 功能列表：手机上先折叠，避免一屏放不下 ---------------- */
+  function setupFeatures() {
+    document.querySelectorAll('.card ul').forEach(function (ul) {
+      var n = ul.children.length;
+      if (n <= 8 || ul.dataset.more) return;
+      ul.dataset.more = '1';
+      ul.classList.add('foldable');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'more-btn';
+      btn.textContent = '展开全部 ' + n + ' 项';
+      btn.addEventListener('click', function () {
+        var open = ul.classList.toggle('open');
+        btn.textContent = open ? '收起' : ('展开全部 ' + n + ' 项');
+      });
+      ul.insertAdjacentElement('afterend', btn);
+    });
+  }
+
   /* ---------------- 更新日志 ---------------- */
   function renderChangelog() {
     $('#changelog-list').innerHTML = D.changelog.map(function (c) {
@@ -221,6 +240,7 @@
   }
 
   renderCards();
+  setupFeatures();
   renderMisc();
   setupWechatTip();
   renderChangelog();

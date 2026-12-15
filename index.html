@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7faf8">
 <meta name="description" content="生意账本：安卓手机里的生意账。回收专业版与多行业通用版，开单、记账、统计，导出详细业务单与作业明细表，数据只存本机。">
 <title>生意账本 · 安卓手机里的生意账</title>
 <link rel="stylesheet" href="style.css">
@@ -69,6 +70,7 @@
         </tbody>
       </table>
     </div>
+    <p class="hint scroll-tip">表格可左右滑动看完整对比 →</p>
     <p class="hint">拿不准选哪个：只做回收、要和企业对账、逐笔整理作业明细，选专业版；还兼做零售、想自己选经营类型，选通用版。</p>
   </section>
 
@@ -173,9 +175,16 @@
   <section id="contact" class="wrap section">
     <h2>联系开发者</h2>
     <p class="section-sub">咨询版本选择、索取试用码 / 授权码、反馈问题或提优化建议，都可以直接联系。</p>
-    <div class="contact-grid">
-      <div class="contact-item"><span>邮箱</span><strong id="contact-email"></strong><button class="btn tiny" data-copy="email">复制</button></div>
-      <div class="contact-item"><span>微信</span><strong id="contact-wechat"></strong><button class="btn tiny" data-copy="wechat">复制</button></div>
+    <div class="contact-wrap">
+      <div class="contact-list">
+        <div class="contact-item"><span>邮箱</span><strong id="contact-email"></strong><button class="btn tiny" data-copy="email">复制</button></div>
+        <div class="contact-item"><span>微信</span><strong id="contact-wechat"></strong><button class="btn tiny" data-copy="wechat">复制</button></div>
+        <p class="hint qr-hint">加微信说明来意即可，试用码 / 授权码一般当天回复；手机上也可以长按二维码，选「识别图中二维码」。</p>
+      </div>
+      <figure class="qr-card">
+        <img src="assets/img/wechat-qr.png" alt="开发者微信二维码，扫码添加好友" width="700" height="700" loading="lazy" data-zoom>
+        <figcaption>微信扫一扫，加我好友</figcaption>
+      </figure>
     </div>
     <p class="copyright">本软件为独立开发，请尊重他人劳动成果、支持正版；未经授权请勿破解、复制或二次分发。导出文件的性质说明见上方常见问题。</p>
   </section>
