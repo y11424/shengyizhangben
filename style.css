@@ -153,6 +153,13 @@ summary{cursor:pointer;font-weight:600;color:var(--green);font-size:15px}
 details p{font-size:14px;color:var(--muted);margin:8px 0 2px}
 
 .contact-wrap{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:18px;align-items:start;margin-top:18px}
+.mp-wrap{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:18px;align-items:center;margin-top:18px}
+.mp-text{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.mp-text h3{margin:0 0 8px}
+.mp-list{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.mp-list li{margin:6px 0}
+.mp-list b{color:var(--green)}
+.mp-note{font-size:13px;color:var(--muted);background:var(--bg);border-radius:8px;padding:10px 12px;margin:12px 0 0}
 .contact-list{display:grid;gap:12px}
 .contact-item{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);
   border:1px solid var(--line);border-radius:10px;padding:14px 16px}
@@ -180,12 +187,12 @@ details p{font-size:14px;color:var(--muted);margin:8px 0 2px}
 
 @media(max-width:760px){
   /* 顶栏：一行搞定，导航横向滑动，别把整屏高度吃掉 */
-  .bar-inner{flex-direction:row;align-items:center;gap:12px;padding:0;min-height:52px}
-  .brand{font-size:16px}
+  .bar-inner{flex-direction:row;align-items:center;gap:10px;padding:0;min-height:52px}
+  .brand{font-size:15px}
   .brand span{display:none}
-  .topbar nav{width:auto;flex:1;gap:10px;padding:0;justify-content:flex-start;
+  .topbar nav{width:auto;flex:1;gap:6px;padding:0;justify-content:flex-start;
     -webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 92%,transparent)}
-  .topbar nav a{font-size:13px;padding:8px 0}
+  .topbar nav a{font-size:12.5px;padding:8px 0}
   html{scroll-padding-top:62px}
 
   .wrap{width:calc(100% - 24px)}
@@ -199,7 +206,7 @@ details p{font-size:14px;color:var(--muted);margin:8px 0 2px}
   .hero-points li{padding:12px 14px;font-size:13px}
   .hero-points strong{font-size:15px}
 
-  .cards,.receipt-grid,.video-grid,.steps,.contact-wrap,.doc-list{grid-template-columns:1fr}
+  .cards,.receipt-grid,.video-grid,.steps,.contact-wrap,.mp-wrap,.doc-list{grid-template-columns:1fr}
   .card{padding:18px;border-radius:16px}
   .card .tagline{min-height:0}
   .card h3{font-size:18px}
@@ -238,10 +245,16 @@ details p{font-size:14px;color:var(--muted);margin:8px 0 2px}
   .log-item{padding:14px 16px}
   .log-item ul{padding-left:16px;font-size:13.5px}
 
-  .contact-wrap{gap:14px}
+  .contact-wrap,.mp-wrap{gap:14px}
+  .mp-text{padding:16px}
+  .mp-list{font-size:13.5px}
   .qr-card{max-width:250px;margin:4px auto 0;width:100%}
   .qr-hint{text-align:center}
 
   .footer{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
   details{padding:11px 14px}
+}
+@media(max-width:380px){
+  .topbar nav{gap:4px}
+  .topbar nav a{font-size:12px}
 }
