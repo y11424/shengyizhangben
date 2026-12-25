@@ -67,7 +67,7 @@ window.SITE_DATA = {
         local: {
           file: 'assets/apk/pro.apk',
           fileName: '生意账本-回收专业版_4.8-Pro.apk',
-          size: '3.60 MB',
+          size: '3.61 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
