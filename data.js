@@ -67,7 +67,7 @@ window.SITE_DATA = {
         local: {
           file: 'assets/apk/pro.apk',
           fileName: '生意账本-回收专业版_4.9-Pro.apk',
-          size: '3.61 MB',
+          size: '3.62 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
@@ -110,7 +110,7 @@ window.SITE_DATA = {
         local: {
           file: 'assets/apk/general.apk',
           fileName: '生意账本-通用版_4.4.apk',
-          size: '3.94 MB',
+          size: '3.95 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pThKjpE_J8bXnTRxfw0AoA1?pwd=tmfy',
         code: 'tmfy',
