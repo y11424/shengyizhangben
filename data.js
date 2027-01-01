@@ -19,7 +19,7 @@
 
 window.SITE_DATA = {
   site: {
-    updatedAt: '2026-12-30',
+    updatedAt: '2027-01-01',
     notice: '', // 需要置顶公告时填一句话，留空则不显示
   },
 
@@ -36,9 +36,9 @@ window.SITE_DATA = {
       badge: '主推 · 回收站 / 中转站',
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
-      version: '5.1 Pro',
-      versionCode: 32,
-      released: '2026-12-30',
+      version: '5.2 Pro',
+      versionCode: 33,
+      released: '2027-01-01',
       features: [
         '散户单与详细业务单双轨开单，支出单、收入单都能记',
         '品类价格、库存自动增减与低库存预警，数量栏可直接输算式',
@@ -56,8 +56,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/pro.apk',
-          fileName: '生意账本-回收专业版_5.1-Pro.apk',
-          size: '3.81 MB',
+          fileName: '生意账本-回收专业版_5.2-Pro.apk',
+          size: '3.86 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
@@ -75,9 +75,9 @@ window.SITE_DATA = {
       badge: '经典 · 多行业',
       tagline: '回收 / 收购、零售店、又收又卖的混合经营都能用，安装后自己选经营类型。',
       audience: '零售店、混合经营的小商户、多行业开单记账',
-      version: '4.6',
-      versionCode: 25,
-      released: '2026-12-30',
+      version: '4.7',
+      versionCode: 26,
+      released: '2027-01-01',
       features: [
         '首次打开可选回收 / 零售店 / 通用三种经营类型',
         '支出单、收入单开单，数量栏可直接输算式',
@@ -93,8 +93,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/general.apk',
-          fileName: '生意账本-通用版_4.6.apk',
-          size: '3.99 MB',
+          fileName: '生意账本-通用版_4.7.apk',
+          size: '4.01 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pThKjpE_J8bXnTRxfw0AoA1?pwd=tmfy',
         code: 'tmfy',
@@ -107,6 +107,26 @@ window.SITE_DATA = {
   },
 
   changelog: [
+    {
+      product: '回收专业版',
+      version: '5.2 Pro',
+      date: '2027-01-01',
+      items: [
+        '物品可填「出售价」，价格历史按收购 / 出售分开记，一进一出差价一眼看清',
+        '物品页和统计页新增「库存预估利润」，按最新价格估算库存能赚多少',
+        '大字体、小屏手机上界面更舒展，价格、合计和弹窗不再挤在一起',
+        '开单选物品时可直接新增物品，保存后自动选中并带入本单',
+      ],
+    },
+    {
+      product: '通用版',
+      version: '4.7',
+      date: '2027-01-01',
+      items: [
+        '大字体、小屏手机上界面更舒展，价格、合计和弹窗不再挤在一起',
+        '开单选物品时可直接新增物品，保存后自动选中并带入本单',
+      ],
+    },
     {
       product: '通用版',
       version: '4.6',
