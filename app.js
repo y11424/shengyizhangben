@@ -167,16 +167,18 @@
   /* ---------------- 界面截图 ---------------- */
   var SHOTS = {
     pro: [
-      ['pro_home.png', '回收品类：收购价、单位与实时库存'],
+      ['pro_home.png', '回收品类：收购价 / 出售价分列、库存与预估利润'],
       ['pro_create.png', '开单页：详细业务单开关与业务登记高亮卡片'],
-      ['pro_compliance.png', '业务信息登记表单'],
+      ['pro_compliance.png', '业务登记表单：来源、去向、转运方与车牌号等'],
+      ['pro_orders.png', '订单页：暂存 / 今日分区、订单搜索与来源去向'],
+      ['pro_history.png', '历史订单：按日查看、当日搜索与收支汇总'],
       ['pro_detail.png', '订单详情：明细、总计与导出入口'],
       ['pro_export.png', '导出 CSV / PDF 单据 / 详细业务单'],
       ['pro_ledger.png', '台账与报表：筛选、汇总与导出'],
-      ['pro_stats.png', '统计：收入、支出与净结余'],
-      ['pro_backup.png', '数据管理：备份、恢复与换机分享'],
-      ['pro_settings.png', '设置：企业档案与单据打印备注'],
-      ['pro_about.png', '关于：联系方式与正版声明'],
+      ['pro_stats.png', '统计：收入、支出、净结余与库存预估利润'],
+      ['pro_backup.png', '数据管理：备份、恢复、恢复点与换机分享'],
+      ['pro_settings.png', '设置：企业档案、客户档案与单据打印备注'],
+      ['pro_about.png', '关于：版本、联系方式与正版声明'],
     ],
     lite: [
       ['lite_orders.png', '订单页：今日收支与订单列表'],
