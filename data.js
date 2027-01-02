@@ -36,8 +36,8 @@ window.SITE_DATA = {
       badge: '主推 · 回收站 / 中转站',
       tagline: '只做回收 / 收购这一件事。散户开单要快，企业整车过磅要全，两套流程互不打扰。',
       audience: '再生资源回收站、中转站、与企业工厂对接的经营者',
-      version: '5.3 Pro',
-      versionCode: 38,
+      version: '5.4 Pro',
+      versionCode: 39,
       released: '2027-01-02',
       features: [
         '散户单与详细业务单双轨开单，支出单、收入单都能记',
@@ -56,8 +56,8 @@ window.SITE_DATA = {
         mode: 'local',
         local: {
           file: 'assets/apk/pro.apk',
-          fileName: '生意账本-回收专业版_5.3-Pro.apk',
-          size: '3.94 MB',
+          fileName: '生意账本-回收专业版_5.4-Pro.apk',
+          size: '3.96 MB',
         },
         url: 'https://pan.xunlei.com/s/VP5pTXgAVbRIjGlc5W-OxemoA1?pwd=47y3',
         code: '47y3',
@@ -107,6 +107,17 @@ window.SITE_DATA = {
   },
 
   changelog: [
+    {
+      product: '回收专业版',
+      version: '5.4 Pro',
+      date: '2027-01-02',
+      items: [
+        '界面整体更紧凑：订单页顶部汇总卡压成三行、物品卡片与搜索框收紧，一屏能多看几条',
+        '订单页「今日收购支出」与「当前结余」支持点小眼睛隐藏金额，重启后保持',
+        '订单详情新增「合计重量」：按单位分组汇总明细净重，去皮算式也能算对',
+        '物品页新增「重量单位转换」：公斤 / 千克 / kg 与斤一键换算档案价格、库存与预警，历史订单和旧单据保持原样，可撤销',
+      ],
+    },
     {
       product: '回收专业版',
       version: '5.3 Pro',
